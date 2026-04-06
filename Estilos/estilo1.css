@@ -1,0 +1,39 @@
+h1 {
+    color: #000000;
+    font-family: "Playfair Display", serif;
+    text-align: center;
+    margin-top: 20px;
+    background-color: #aa50ff;
+    border-color: rgb(0, 0, 0);
+    border-width: 3px;
+    border-style: solid;
+
+}
+h2 {
+    color: #aa50ff;
+    font-family: "Playfair Display", serif;
+    text-align: left;
+    margin-top: 20px;
+    text-align: center;
+    
+}
+h3 {
+    color: #aa50ff;
+    font-family: "Playfair Display", serif;
+    margin-top: 20px;
+    
+}
+body {
+    background-color: #ffffe4;
+    font-family: "Arial", sans-serif;
+    color: #000000;
+    margin: 0;
+    padding: 0;
+    margin-left: 20px;
+}
+img {
+    display: block;
+    margin: 0 auto;
+    max-width: 100%;
+    height: auto;
+}
